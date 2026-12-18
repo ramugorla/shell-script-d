@@ -1,10 +1,10 @@
 #!/bin/bash 
 
-echo "Please enter your username:: "
 
-read USERNAME 
+read -s USERNAME 
+echo "user entered username:: $USERNAME "
 
-echo "Please enter your password:: "
+echo "user entered Password:: $PASSWORD"
 
-read PASSWORD
+read -s PASSWORD
 
