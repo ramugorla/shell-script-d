@@ -13,3 +13,21 @@ then
     exit 1 
 fi 
 
+VALIDATE(){
+    if [ $1 -ne 0 ]
+    then
+        echo -e "Installing $2 ... $R Failure $N"
+    else
+        echo -e "Installing $2 ... $G Success $N"
+}
+
+
+dnf list installed gcc 
+if [ $? -ne 0 ]
+then 
+    dnf install gcc -y 
+    VALIDATE $? "Mysql"
+else
+    echo -e "Mysql Installed ... $Y already $N"
+fi 
+
