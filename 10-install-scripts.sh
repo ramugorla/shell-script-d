@@ -14,7 +14,6 @@ then
     exit 1
 fi 
 
-echo -e " $B Ramu $N"
 
 dnf install mysql -y 
 if [ $? -ne 0 ]
