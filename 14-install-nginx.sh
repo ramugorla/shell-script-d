@@ -17,7 +17,7 @@ dnf list installed nginx
 if [ $? -ne 0 ]
 then
     dnf install nginx -y 
-    systemtcl start nginx
+    systemctl start nginx
     if [ $? -ne 0 ]
     then
         echo -e "Installing nginx ... $R Failure $N"
