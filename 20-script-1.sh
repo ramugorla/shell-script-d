@@ -1,10 +1,10 @@
-#!/bin/bash 
+#!/bin/bash
 
-MSG="Hello from Script"
+MSG="SCRIPT1"
+GREET="Hi from SCRIPT-1"
+#source ./21-script-2.sh
 
-echo "Message: $MSG"
+echo "Hello from: $MSG"
+#echo "A value: $A"
 
 sh 21-script-2.sh
-
-echo "Message from script-2: $MSG2"
-
