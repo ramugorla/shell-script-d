@@ -20,6 +20,7 @@ then
     if [ $? -ne 0 ]
     then
         echo -e "Installing Mysql ... $R Failure $N"
+        exit 1
     else
         echo -e "Installing Mysql ... $G Success $N"
     fi 
@@ -35,6 +36,7 @@ then
     if [ $? -ne 0 ]
     then
         echo -e "Installing git ... $R Failure $N"
+        exit 1 
     else
         echo -e "Installing git ... $G Success $N"
     fi 
