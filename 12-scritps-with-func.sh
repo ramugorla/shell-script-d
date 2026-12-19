@@ -27,7 +27,7 @@ dnf list installed gcc
 if [ $? -ne 0 ]
 then 
     dnf install gcc -y 
-    VALIDATE $? "Mysql"
+    VALIDATE $? "gcc"
 else
     echo -e "Mysql Installed ... $Y already $N"
 fi 
