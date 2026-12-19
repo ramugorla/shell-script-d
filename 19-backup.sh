@@ -10,7 +10,7 @@ DEST_DIR=$2
 DAYS=${3:-14}
 
 VALIDATE(){
-    echo -e "$R USAGE:: $N SOURCE_DIR DEST_DIR DAYS(Optional)"
+    echo -e "$R USAGE:: $N sh 19-backup.sh <SOURCE_DIR> <DEST_DIR> <DAYS(Optional)>"
     exit 1 
 }
 
