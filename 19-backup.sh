@@ -23,11 +23,10 @@ USAGE(){
 
 mkdir -p $LOGS_FOLDER
 
-
 if [ $# -lt 2 ]
-then 
+then
     USAGE
-fi 
+fi
 
 if [ ! -d "$SOURCE_DIR" ]
 then
