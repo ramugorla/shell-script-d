@@ -1,8 +1,5 @@
-#!/bin/bash
+#!/bin/bash 
 
-MSG="SCRIPT2"
-#A="10"
+MSG="Script-2"
 
-#echo "Hello from: $MSG"
-
-echo "Greeting: $GREET"
+echo "Hello from $MSG"
