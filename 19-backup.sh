@@ -21,6 +21,7 @@ USAGE(){
     exit 1 
 }
 
+mkdir -p $LOGS_FOLDER
 
 
 if [ $# -lt 2]
