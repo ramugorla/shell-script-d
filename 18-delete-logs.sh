@@ -9,5 +9,5 @@ LOG_FILES=$(find $LOGS_FOLDER -name "*.log" -mtime +14)
 
 while read -r line
 do 
-    echo "Deleting Files: $line
+    echo "Deleting Files: $line"
 done <<<$LOG_FILES
