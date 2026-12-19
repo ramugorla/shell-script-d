@@ -6,5 +6,5 @@ DISK_USAGE=$(df -hT | grep xfs)
 
 while read -r line
 do 
-    echo $line | cut -d " " f6 | awk -F " " '{print $NF}' 
+    echo "$line | cut -d " " f6 | awk -F " " '{print $NF}'"
 done <<< $DISK_USAGE
